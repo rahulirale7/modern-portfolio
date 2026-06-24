@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rahul — Software Developer</title>
+<meta name="description" content="Portfolio of Rahul, Software Developer. Projects, skills, and contact." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">Rahul</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#blog">Writing</a>
+      <a href="#contact">Contact</a>
+      <a href="resume.pdf" class="nav-resume" id="resumeLink" download>Resume</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="hero-photo-panel">
+    <img src="rahul-portrait.jpeg" alt="Portrait of Rahul" class="hero-photo">
+    <div class="hero-photo-overlay"></div>
+  </div>
+
+  <div class="hero-copy">
+    <p class="hero-index">Index — 001 / Developer</p>
+    <h1 class="hero-name">Rahul<span class="hero-name-period">.</span></h1>
+    <p class="hero-role">Software &amp; Web Developer</p>
+    <p class="hero-statement">I build things on the internet — backends that hold their shape under pressure, and interfaces people don't have to think about. Currently looking for the next interesting problem.</p>
+    <div class="hero-actions">
+      <a href="#work" class="btn btn-primary">See the work</a>
+      <a href="#contact" class="btn btn-ghost">Say hello</a>
+    </div>
+  </div>
+</header>
+
+<div class="torn-divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 36" preserveAspectRatio="none"><path d="M0,18 C40,2 80,32 120,16 C160,0 200,30 240,14 C280,-2 320,28 360,12 C400,2 440,30 480,16 C520,0 560,28 600,14 C640,2 680,32 720,16 C760,0 800,28 840,14 C880,2 920,30 960,16 C1000,2 1040,28 1080,14 C1120,2 1160,30 1200,16 L1200,36 L0,36 Z"/></svg>
+</div>
+
+<main>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="section-inner about-inner">
+    <div class="section-tag">
+      <span class="tag-num">01</span>
+      <span class="tag-label">About</span>
+    </div>
+    <div class="about-grid">
+      <p class="about-lede">A developer who reads the error message before panicking.</p>
+      <div class="about-text">
+        <p>I started out tinkering with code just to see what would break, and somewhere along the way it turned into a way of thinking — break the problem down, find the smallest piece that works, build outward from there.</p>
+        <p>Most of my time goes into full-stack web work: clean APIs on one side, interfaces that don't make people think twice on the other. I care a lot about the parts nobody notices until they're missing — load times, error states, the edge case nobody planned for.</p>
+        <div class="about-facts">
+          <div class="fact"><span class="fact-label">Based in</span><span class="fact-val">Maharashtra, India</span></div>
+          <div class="fact"><span class="fact-label">Focus</span><span class="fact-val">Full-stack web development</span></div>
+          <div class="fact"><span class="fact-label">Status</span><span class="fact-val fact-live">Open to opportunities</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="section section-raised" id="skills">
+  <div class="section-inner">
+    <div class="section-tag">
+      <span class="tag-num">02</span>
+      <span class="tag-label">Skills</span>
+    </div>
+    <div class="skills-layout">
+      <div class="skills-col">
+        <h3>Languages &amp; Frameworks</h3>
+        <div class="tag-cloud">
+          <span class="chip chip-a">JavaScript</span>
+          <span class="chip chip-b">TypeScript</span>
+          <span class="chip chip-a">React</span>
+          <span class="chip chip-c">Next.js</span>
+          <span class="chip chip-b">Node.js</span>
+          <span class="chip chip-a">Express</span>
+        </div>
+      </div>
+      <div class="skills-col">
+        <h3>Data &amp; Infrastructure</h3>
+        <div class="tag-cloud">
+          <span class="chip chip-b">PostgreSQL</span>
+          <span class="chip chip-c">MongoDB</span>
+          <span class="chip chip-a">Redis</span>
+          <span class="chip chip-b">Docker</span>
+          <span class="chip chip-c">Vercel</span>
+          <span class="chip chip-a">AWS (basics)</span>
+        </div>
+      </div>
+      <div class="skills-col">
+        <h3>Tools &amp; Practice</h3>
+        <div class="tag-cloud">
+          <span class="chip chip-c">Git &amp; GitHub</span>
+          <span class="chip chip-a">Figma</span>
+          <span class="chip chip-b">REST APIs</span>
+          <span class="chip chip-c">GraphQL</span>
+          <span class="chip chip-a">Testing (Jest)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORK / PROJECTS ================= -->
+<section class="section" id="work">
+  <div class="section-inner">
+    <div class="section-tag">
+      <span class="tag-num">03</span>
+      <span class="tag-label">Selected work</span>
+    </div>
+
+    <div class="logbook">
+
+      <article class="log-entry">
+        <span class="log-index">01</span>
+        <div class="log-body">
+          <div class="log-head">
+            <h3>SyncFlow – MERN Project Management Platform </h3>
+            <span class="log-year">2026</span>
+          </div>
+          <p>•	Built platform for clients, projects, teams, invoices, and analytics.<br>
+             •	Implemented JWT authentication and RBAC-protected routes.
+</p>
+          <div class="log-stack"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+        </div>
+        <div class="log-links">
+          <a href="#" target="_blank" rel="noopener">Live →</a>
+          <a href="#" target="_blank" rel="noopener">Code →</a>
+        </div>
+      </article>
+
+      <article class="log-entry">
+        <span class="log-index">02</span>
+        <div class="log-body">
+          <div class="log-head">
+            <h3>ServiceHub – Multi-Vendor Service Booking Platform </h3>
+            <span class="log-year">2025</span>
+          </div>
+          <p>•	Built a full-stack multi-vendor service booking platform enabling customers to discover, compare, and book services from multiple vendors through a unified marketplace.<br>
+•	Designed secure JWT-based authentication with bcrypt password hashing and role-based access for customers, vendors, and admins.<br>
+•	Modeled vendors, services, bookings, and reviews using MongoDB + Mongoose with optimised schema relationships for fast querying.<br>
+•	Integrated Nodemailer for automated booking confirmations, status updates, and vendor notification emails.<br>
+•	Built a responsive React.js frontend with Tailwind CSS and React Router DOM, consuming REST APIs via Axios for real-time booking and vendor management.<br>
+•	Deployed the API on Render and the client on Vercel, with MongoDB Atlas as the managed cloud database for production use.<br>
+</p>
+          <div class="log-stack"><span>Backend: Node.js, Express.js, MongoDB + Mongoose, JWT, bcrypt, Nodemailer  |  Frontend: React.js, Tailwind CSS, React Router DOM, Axios  |  Deployment: Render (API) + Vercel (Client) + MongoDB Atlas</span></div>
+        </div>
+        <div class="log-links">
+          <a href="#" target="_blank" rel="noopener">Live →</a>
+          <a href="#" target="_blank" rel="noopener">Code →</a>
+        </div>
+      </article>
+
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= WRITING / BLOG ================= -->
+<section class="section section-raised" id="blog">
+  <div class="section-inner">
+    <div class="section-tag">
+      <span class="tag-num">04</span>
+      <span class="tag-label">Writing</span>
+    </div>
+    <div class="blog-grid">
+      <article class="blog-card">
+        <span class="blog-date">May 2026</span>
+        <h3>Why I stopped reaching for global state</h3>
+        <p>A few hard lessons from over-engineering a project that didn't need it.</p>
+        <a href="#" class="blog-link">Read →</a>
+      </article>
+      <article class="blog-card">
+        <span class="blog-date">Mar 2026</span>
+        <h3>APIs that don't need a changelog</h3>
+        <p>Small habits that keep an API stable enough that nobody has to read the release notes.</p>
+        <a href="#" class="blog-link">Read →</a>
+      </article>
+      <article class="blog-card">
+        <span class="blog-date">Jan 2026</span>
+        <h3>The first 100ms of a page load</h3>
+        <p>What actually happens before a user sees anything — and where most of that time goes.</p>
+        <a href="#" class="blog-link">Read →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact-section" id="contact">
+  <div class="section-inner">
+    <div class="section-tag">
+      <span class="tag-num">05</span>
+      <span class="tag-label">Contact</span>
+    </div>
+    <h2 class="contact-heading">Have a project in mind?<br>I'd like to hear about it.</h2>
+    <div class="contact-grid">
+      <form class="contact-form" id="contactForm">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="What's on your mind?" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+      <div class="contact-links">
+        <a href="mailto:hello@rahuldev.in" class="contact-link">
+          <span class="contact-link-label">Email</span>
+          <span class="contact-link-val">rahulirale911@gmail.com</span>
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-link-label">GitHub</span>
+          <span class="contact-link-val">@https://github.com/rahulirale7</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-link-label">LinkedIn</span>
+          <span class="contact-link-val">/in/rahul</span>
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-link-label">Twitter</span>
+          <span class="contact-link-val">@rahul_dev</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Designed &amp; built by Rahul · <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
